@@ -29,3 +29,8 @@ scripts/            프로젝트 생성 스크립트
 - Worker: `https://lookfar.outinletter.workers.dev`, 배포는 `npx wrangler deploy`(루트) 또는 main 푸시 시 Cloudflare 빌드. Secret `APNS_KEY`, `APNS_KEY_ID` 등록됨.
 - 현재: 푸시 방식 전환·배포 완료. 기기에서 실제 점등은 아직 확인 전.
 - 다음: 기기에서 5분 간격 신호 확인 → TestFlight로 운영 푸시 확인 → 스크린샷 재촬영 → 처리방침·지원 페이지 공개.
+
+## 빌드 넘버 / 배포 규칙
+
+- TestFlight 업로드 또는 App Store 심사 신청 시를 제외하고는 빌드 넘버(CFBundleVersion / CURRENT_PROJECT_VERSION)를 올리지 않는다.
+- 일반 작업 후에는 빌드 넘버를 그대로 둔 채 GitHub에 푸시하고 아이폰에 설치한다.
